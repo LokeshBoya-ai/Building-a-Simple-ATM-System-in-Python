@@ -1,0 +1,49 @@
+##Introduction
+As I progressed through my beginner Python journey, I wanted to test how well I understood the basics — without relying on advanced concepts like lists, functions, or object-oriented programming.
+
+So I set a challenge for myself: Can I simulate a real-world ATM system using just loops, conditionals, and variables?
+
+This article walks through the three challenges I completed back-to-back, each one building on the previous, and how those steps helped reinforce core programming fundamentals of python.
+
+
+🔐 Level 1: PIN Authentication System
+Goal: Accept a 4-digit PIN and lock the account after 3 failed attempts.
+
+Key Concepts Used:
+
+while loops
+if/else conditionals
+Counters and basic control flow
+
+
+💵 Level 2: One-Time ATM Transaction
+Goal: Add options for checking balance, depositing, or withdrawing money.
+
+Key Concepts Used:
+
+Nested conditionals
+Basic arithmetic
+State management
+
+
+🔁 Level 3: Full ATM Session with Repeatable Menu (Scaling it)
+Goal: Allow users to perform multiple transactions until they exit.
+
+Key Concepts Used:
+
+Menu-driven loop
+Persistent state
+User-controlled exit
+
+🎯 Final Thoughts
+This challenge helped me consolidate my understanding of input/output, control flow, loops, and variable management. It showed that meaningful programs can be built with just the basics — as long as the logic is clear.
+
+I hope this inspires beginners to test themselves by building projects as they learn. It’s one thing to read syntax, but another to solve real problems.
+
+📌 Closing Note
+While this isn’t a groundbreaking piece of software, it marks a personal milestone in my Python learning journey. It’s a checkpoint I wanted to document publicly — to reflect on how far I’ve come and to encourage other learners to embrace small, consistent wins.
+
+By sharing this on my Medium profile, I’m not showcasing perfection — I’m showcasing progress. And that matters more in the long run.
+
+🏷️ Suggested Tags:
+#Python, #BeginnerProjects, #ATMProject, #ProgrammingBasics, #LearningToCode
